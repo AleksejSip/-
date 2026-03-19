@@ -34,3 +34,11 @@ The notebook downloads and uses the CellBinDB dataset from Zenodo (record 153702
 ```bash
 git clone https://github.com/yourusername/cell-segmentation-analysis.git
 cd cell-segmentation-analysis
+2. Install required packages:
+
+bash
+pip install -r requirements.txt
+3. Run the Jupyter notebook:
+
+bash
+jupyter notebook Shipov_code_VKR.ipynb
