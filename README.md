@@ -27,18 +27,3 @@ The notebook requires the following Python packages:
 ## 📊 Dataset
 
 The notebook downloads and uses the CellBinDB dataset from Zenodo (record 15370205). If the download fails, it falls back to a Kaggle blood cells dataset.
-
-## 🚀 Usage
-
-1. Clone this repository:
-```bash
-git clone https://github.com/yourusername/cell-segmentation-analysis.git
-cd cell-segmentation-analysis
-2. Install required packages:
-
-bash
-pip install -r requirements.txt
-3. Run the Jupyter notebook:
-
-bash
-jupyter notebook Shipov_code_VKR.ipynb
